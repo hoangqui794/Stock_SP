@@ -1,0 +1,13 @@
+**/bin
+**/obj
+**/TestResults
+**/.vs
+**/.git
+**/.gitignore
+**/appsettings.Development.json
+**/appsettings.Local.json
+.dockerignore
+LICENSE
+README.md
+*.sln
+*.user
